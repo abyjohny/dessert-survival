@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost to be Led – Desert Survival Workshop</title>
+    <meta name="description" content="An interactive leadership training worksheet page for the Desert Survival team-building exercise.">
+    <!-- Google Fonts: Cinzel for premium editorial headings, Outfit for body text and table elements -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle fade-up">Corporate Leadership Training</span>
+            <h1 class="hero-title fade-up">
+                <span class="title-top">Lost to be Led</span>
+                <span class="title-bottom">Desert Survival</span>
+            </h1>
+        </div>
+    </section>
+
+    <!-- Scenario Section -->
+    <section class="section scenario-section" id="scenario">
+        <div class="container">
+            <h2 class="section-title fade-up-on-scroll">Scenario</h2>
+            <div class="video-wrapper fade-up-on-scroll">
+                <video class="scenario-video" controls poster="desert_hero.png">
+                    <source src="Dessert Survival.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Procedure Section -->
+    <section class="section procedure-section" id="procedure">
+        <div class="container">
+            <h2 class="section-title fade-up-on-scroll">Procedure</h2>
+            <div class="info-card fade-up-on-scroll">
+                <div class="card-accent-bar"></div>
+                <div class="card-content">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                        </svg>
+                    </div>
+                    <p class="procedure-text">
+                        You are to decide an order in which these items are to be listed according to their importance for your survival. Some things are helpful and necessary. Some things are harmful. The more you think about it the better your answers will be. There are right answers.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Survival Ranking Sheet Section -->
+    <section class="section table-section" id="ranking-sheet">
+        <div class="container-wide">
+            <h2 class="section-title fade-up-on-scroll">Survival Ranking Sheet</h2>
+            
+            <div class="table-outer fade-up-on-scroll">
+                <div class="table-responsive">
+                    <table class="ranking-table">
+                        <thead>
+                            <tr>
+                                <th class="col-item">Item</th>
+                                <th class="col-input">Individual Answers</th>
+                                <th class="col-input">Group Answers</th>
+                                <th class="col-expert">
+                                    <div class="expert-header-content">
+                                        <span class="expert-header-title">Expert Answers</span>
+                                        <button id="reveal-next-btn" class="reveal-btn">Reveal Next (1)</button>
+                                    </div>
+                                </th>
+                                <th class="col-input">Individual Difference</th>
+                                <th class="col-input">Group Difference</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Row 1 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Coat icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <path d="M4 8l3-3h10l3 3-1 6h-3v6H8v-6H5L4 8z" />
+                                                <path d="M12 5v15" stroke-dasharray="3 3" />
+                                                <path d="M8 8h8" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">One heavy topcoat per person</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="2"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 2 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Flashlight icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <path d="M18 6l-6 6-3-3 6-6 3 3z" />
+                                                <path d="M11 7L7 11" />
+                                                <path d="M6 12l-3 5v2h2l5-3" />
+                                                <path d="M17 3l4 4" />
+                                                <path d="M13 2.5a13 13 0 0 0 8.5 8.5" stroke-dasharray="2 2" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">A flashlight and battery supplies</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="4"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 3 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Whiskey Bottle icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <path d="M10 3h4v4h-4z" />
+                                                <path d="M8 8h8c1 0 2 1 2 2v10c0 1-1 2-2 2H8c-1 0-2-1-2-2V10c0-1 1-2 2-2z" />
+                                                <path d="M9 13h6" />
+                                                <path d="M12 8v14" stroke-dasharray="2 2" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">A bottle of whiskey</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="14"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 4 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Mirror icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <circle cx="12" cy="9" r="6" />
+                                                <path d="M12 15v6M9 21h6" />
+                                                <path d="M9 7a3 3 0 0 1 5 0" stroke-dasharray="2 2" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">One small mirror</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="1"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 5 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Book icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                                                <path d="M8 6h8M8 10h8M8 14h6" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">A book entitled "Edible Animals of the Desert"</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="13"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 6 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Pocket Knife icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <rect x="3" y="10" width="10" height="4" rx="1" />
+                                                <path d="M8 10V4h2L9 10" />
+                                                <path d="M5 14v6l-2-2 2-4" />
+                                                <path d="M13 12h8c0-2-3-2-3-2v2" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">One pocket knife</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="6"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 7 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Map icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6z" />
+                                                <path d="M9 3v15M15 6v15" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">One map</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="12"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 8 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Parachute icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <path d="M12 2C6.5 2 2 6.5 2 12c0 2 1 3 2.5 4L12 22l7.5-6c1.5-1 2.5-2 2.5-4 0-5.5-4.5-10-10-10z" />
+                                                <path d="M2 12h20M12 2v20" stroke-dasharray="1 1" />
+                                                <path d="M6.5 16L12 22l5.5-6" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">One red parachute</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="5"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 9 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Water Bottle icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <path d="M10 2h4v3h-4z" />
+                                                <path d="M8 8c0-2.2 1.8-3 4-3s4 .8 4 3v11a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3V8z" />
+                                                <path d="M8 11h8" />
+                                                <path d="M12 11v8" stroke-dasharray="2 2" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">One litre of water per person</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="3"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 10 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Salt Tablets icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <rect x="6" y="8" width="12" height="13" rx="2" />
+                                                <path d="M9 8V5h6v3" />
+                                                <circle cx="10" cy="13" r="1" fill="currentColor" />
+                                                <circle cx="14" cy="13" r="1" fill="currentColor" />
+                                                <circle cx="12" cy="17" r="1.5" fill="currentColor" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">One bottle of salt tablets</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="15"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 11 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Pistol icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <path d="M5 8h12l1 1-1 4H9L5 8zm10 5l1 5-2 1-2-5h3z" />
+                                                <path d="M9 11v2" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">One loaded .45 caliber pistol</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="8"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 12 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Raincoat icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <path d="M12 3a3 3 0 0 0-3 3c0 .8.2 1.4.6 2H4l2 11h12l2-11h-5.6c.4-.6.6-1.2.6-2a3 3 0 0 0-3-3z" />
+                                                <path d="M12 8v11" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">One plastic raincoat</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="7"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 13 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- First Aid icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <rect x="3" y="5" width="18" height="14" rx="2" />
+                                                <path d="M12 8v8M8 12h8" />
+                                                <path d="M9 5V3h6v2" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">One first aid kit</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="10"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 14 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Sunglasses icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <circle cx="6.5" cy="12.5" r="3.5" />
+                                                <circle cx="17.5" cy="12.5" r="3.5" />
+                                                <path d="M10 12.5h4" />
+                                                <path d="M3 12.5c0-4 4-5 9-3 5-2 9-1 9 3" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">One pair of sunglasses per person</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="9"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                            <!-- Row 15 -->
+                            <tr class="table-row">
+                                <td class="item-cell">
+                                    <div class="item-info">
+                                        <div class="item-icon-wrapper">
+                                            <!-- Compass icon -->
+                                            <svg viewBox="0 0 24 24" class="item-svg" fill="none" stroke="currentColor" stroke-width="1.8">
+                                                <circle cx="12" cy="12" r="10" />
+                                                <polygon points="12,7 14,12 12,17 10,12" />
+                                                <circle cx="12" cy="12" r="1" fill="currentColor" />
+                                            </svg>
+                                        </div>
+                                        <span class="item-name">A magnetic compass</span>
+                                    </div>
+                                </td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="1" max="15" placeholder="-"></td>
+                                <td class="expert-cell"><span class="expert-badge" data-rank="11"></span></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                                <td><input type="number" class="rank-input" min="0" max="15" placeholder="-"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructions Section -->
+    <section class="section instructions-section" id="instructions">
+        <div class="container">
+            <h2 class="section-title fade-up-on-scroll">Instructions</h2>
+            <div class="info-card variant-card fade-up-on-scroll">
+                <div class="card-accent-bar"></div>
+                <div class="card-content">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <p class="procedure-text">
+                        On your own you will first make your individual decisions. You will put #1 in the appropriate column for the item which you think is most important. Put a #2 next to the second most important item and continue until every item has been ranked through #15. When everyone in your group of survivors has finished making their individual decisions you will make your group decisions. Decide as a group which item is first, second and so on, then place those rankings into the Group Answers column.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Thank You Section -->
+    <section class="thank-you-section" id="thank-you">
+        <div class="container">
+            <h2 class="thank-you-title fade-up-on-scroll">Thank You</h2>
+            <p class="thank-you-subtitle fade-up-on-scroll">Leadership begins with decision making, communication and teamwork.</p>
+            <div class="decor-line fade-up-on-scroll"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
